@@ -1,0 +1,217 @@
+{
+  "name": "Thomas Gil",
+  "title": "Full-Stack Developer · AI-Augmented",
+  "contact": {
+    "website": "www.thomas-gil.fr",
+    "email": "thomas.gil.dev@gmail.com",
+    "phone": "+33 7 62 50 70 97",
+    "linkedin": "/thomas-gil-dev-web",
+    "github": "ThomasGil92",
+    "twitter": "thomasgil"
+  },
+  "summary": "I ship production-ready apps in weeks, not months. Specialized in clean architecture and AI-augmented workflows, I help startups and scale-ups build faster without accumulating technical debt. Your codebase stays maintainable as your team grows.",
+  "key_points": [
+    "5+ years shipping web apps with React, Next.js, and Nest.js",
+    "Clean Architecture specialist — code that scales with your team",
+    "TDD practitioner — 100% tested domains, zero regression anxiety",
+    "Trained 300+ developers at O'clock (87% satisfaction rate)",
+    "Remote-first since 2020 — async communication, on-time delivery",
+    "Self-directed and proactive — I ship, not just code"
+  ],
+  "skills": {
+    "hard_skills": [
+      "React, Next.js",
+      "Nest.js, Node, Directus, Firebase, Supabase",
+      "Docker, Vercel, Netlify, Railway, Heroku",
+      "Tailwindcss, Bootstrap, Shadcn",
+      "Slack, Discord, Slippers",
+      "Vitest, Jest, Enzyme, Cypress",
+      "Jira, Trello, Notion, Google Drive"
+    ],
+    "soft_skills": [
+      "Team collaboration",
+      "Clear communication",
+      "Autonomy",
+      "Quick learning",
+      "Problem solving",
+      "Analytical thinking",
+      "Adaptability"
+    ]
+  },
+  "experiences": [
+    {
+      "title": "Fullstack Developer",
+      "company": "CAMPA",
+      "year": "2025",
+      "location": "Full Remote",
+      "technologies": "Next.js, Nest.js, AWS Textract, Tanstack, Typescript, CoreUI, AWS S3",
+      "company_size": "SA Company (≈50 people)",
+      "projects": [
+        {
+          "name": "Intelligent Document Extraction Platform (OCR)",
+          "description": [
+            "Development of a full-stack GED application with automated OCR via AWS Textract on PDF/Excel.",
+            "Implementation of a manual validation/correction interface and real-time tracking (SSE).",
+            "Configuration of advanced extraction rules per supplier (multi-pages, tables, metadata)."
+          ],
+          "impacts": "Cut manual entry time by 90%. Now processing 5,000+ documents monthly."
+        },
+        {
+          "name": "Automated Email Collection & Secure Storage",
+          "description": [
+            "Automation of email reception via IMAP (suppliers, invoices, quotes).",
+            "Setup of secure storage on AWS S3 with generation of temporary signed URLs.",
+            "Indexing of attachments for advanced full-text search."
+          ],
+          "impacts": "Zero document loss. 100% automated attachment handling."
+        },
+        {
+          "name": "Supplier Document Management Web Application",
+          "description": [
+            "Creation of an intelligent search interface with dynamic filters, pagination, CSV/PDF export.",
+            "Integration of a real-time tracking system (SSE) for processing statuses."
+          ],
+          "impacts": "Search time down 85%."
+        }
+      ]
+    },
+    {
+      "title": "Fullstack Developer",
+      "company": "FLUENTICA",
+      "year": "2024",
+      "location": "Full Remote",
+      "technologies": "Next.js, Supabase, Typescript, TailwindCSS, Shadcn, Redux, Vitest",
+      "description": [
+        "Development of a SaaS language learning application in clean architecture with SSR, OpenAI prompt management, and dynamic content generation.",
+        "Setup of a modular reusable architecture and a complete testing system (Vitest)."
+      ],
+      "impacts": "100% tested domain. Refactoring without fear."
+    },
+    {
+      "title": "Fullstack Trainer",
+      "company": "ECOLE O'CLOCK",
+      "year": "2022-2024",
+      "location": "Full Remote",
+      "technologies": "React, Svelte.js, Node.js, Directus, Javascript, HTML, CSS, Web Accessibility, EJS, Redux, Vitest, Netlify",
+      "company_size": "SAS Company (≈150 people)",
+      "description": [
+        "Training of +300 students in fullstack development (React, Node, accessibility, TDD).",
+        "Creation and facilitation of real team projects with code review, CI/CD, and deployment.",
+        "Adaptation of educational content based on learner feedback."
+      ],
+      "impacts": "87% satisfaction. 80% certification rate. 83% job placement at 2 years."
+    },
+    {
+      "title": "Frontend Trainer",
+      "company": "3W ACADEMY",
+      "year": "2022",
+      "location": "Full Remote",
+      "technologies": "React, Advanced Javascript, Node.js",
+      "description": [
+        "Training of an apprentice cohort on React and modern application architecture.",
+        "Setup of practical exercises with collective code review."
+      ]
+    },
+    {
+      "title": "Frontend Developer",
+      "company": "IFTBI",
+      "year": "2022",
+      "location": "Full Remote",
+      "technologies": "Next.js, ChakraUI",
+      "description": [
+        "Development of the information and registration page for a school specialized in Cryptocurrency."
+      ]
+    },
+    {
+      "title": "Fullstack Developer",
+      "company": "INTEGRATIVE PHENOMICS",
+      "year": "2022-2023",
+      "location": "Full Remote",
+      "technologies": "Next.js, Supabase, Javascript, HTML, TailwindCSS, Shadcn, Redux, Vitest, Git, Github",
+      "team_size": "6 people (2 dev, 1 data scientist, 1 nutritionist, 1 PM, 1 graphic designer)",
+      "description": [
+        "Creation of two B2B/B2C web applications for microbiome analysis with patient dashboard, scientific visualization (D3.js), and automated PDF report generation.",
+        "Implementation of a Firebase back-office for managing articles, users, and analyses.",
+        "Development of a showcase site + SEO blog with dynamic content management."
+      ],
+      "impacts": "Analysis time cut by 70%."
+    },
+    {
+      "title": "Frontend Developer",
+      "company": "QUINTYSS LIMITED",
+      "year": "2021",
+      "location": "Full Remote",
+      "technologies": "Next.js, TinyMCE, Draft.js, Git, AWS S3, HTML, CSS",
+      "team_size": "4 people (1 lead, 2 dev, 1 PM)",
+      "description": [
+        "Integration of advanced TinyMCE (image/video upload, customization) in a custom CMS.",
+        "Management of secure media storage on S3 via protected API."
+      ]
+    },
+    {
+      "title": "Frontend Developer",
+      "company": "BPI FRANCE",
+      "year": "2021",
+      "location": "Full Remote",
+      "technologies": "Javascript, HTML, CSS, I18N",
+      "team_size": "2 people (1 dev, 1 designer)",
+      "description": [
+        "Development of an authentication interface.",
+        "Development of a multilingual account creation page."
+      ]
+    },
+    {
+      "title": "Fullstack Developer",
+      "company": "CHRYSOMLE PODOLOGIE",
+      "year": "2021",
+      "location": "Full Remote",
+      "technologies": "Wordpress, Elementor, CSS",
+      "description": [
+        "Creation of a WordPress showcase site and integrated blog.",
+        "Training of the client in autonomous content management."
+      ]
+    },
+    {
+      "title": "Cook / Server / Barman / Reception Organizer",
+      "company": "RESTAURATION",
+      "year": "2008 - 2019",
+      "team_size": "10 people",
+      "description": [
+        "Organization of +200 receptions (weddings, seminars, birthdays).",
+        "Stock management, service, bar, and team coordination."
+      ]
+    }
+  ],
+  "educations": [
+    {
+      "title": "TDD and Clean Architecture with React",
+      "institution": "Wealcome",
+      "year": "2024"
+    },
+    {
+      "title": "React, Redux, Node.js, Front to Back, ...",
+      "institution": "Udemy",
+      "year": "2019 - 2020"
+    },
+    {
+      "title": "Junior Web Developer",
+      "institution": "OpenClassrooms",
+      "year": "2019"
+    }
+  ],
+  "languages": [
+    {
+      "language": "French",
+      "level": "Native language"
+    },
+    {
+      "language": "English",
+      "level": "Technical"
+    }
+  ],
+  "interests": [
+    "Creating tutorials and sharing technical knowledge",
+    "Staying current with JavaScript ecosystem evolution",
+    "Escape rooms, strategy games, hiking"
+  ]
+}
