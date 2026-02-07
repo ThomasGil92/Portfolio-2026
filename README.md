@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Thomas Gil — Full-Stack & AI-Augmented Developer Portfolio
 
-## Getting Started
+## Build Production-Ready Apps. Faster.
 
-First, run the development server:
+**I help startups and teams ship robust web applications in weeks, not months.**
+
+- Clean architecture, tested code, zero technical debt
+- AI-powered workflows for rapid delivery
+- 5+ years experience: SaaS, B2B/B2C, EdTech
+
+---
+
+## What You'll Find Here
+
+- **Featured Projects:** Real business results — 90% time savings, 100% test coverage, scalable apps
+- **Tech Stack:** React, Next.js, Nest.js, TypeScript, Supabase, AWS, and more
+- **Open Source:** See my code and contributions
+- **YouTube:** Tutorials, tips, and dev insights
+- **Client Testimonials:** Trusted by technical leaders
+
+---
+
+## Why Work With Me?
+
+- **Proven Impact:**
+  - OCR platform: 90% less manual entry, 5,000+ docs/month, zero errors
+  - Language SaaS: 100% tested domain, OpenAI-powered
+  - Trained 300+ devs, 83% job placement
+- **Modern, Maintainable Code:**
+  - Clean architecture, TDD, CI/CD, accessibility
+  - Fast onboarding for teams
+- **Reliable Delivery:**
+  - On-time, on-budget, no surprises
+  - Transparent communication
+
+---
+
+## Ready to Ship Your Next Feature?
+
+- **Freelance or Full-Time:** Open to new projects and roles
+- **Contact:** [thomas.gil.dev@gmail.com](mailto:thomas.gil.dev@gmail.com) | [LinkedIn](https://linkedin.com/in/thomas-gil-dev-web) | [Portfolio](https://www.thomas-gil.fr)
+
+[Let’s Talk](#contact) | [See My Projects](#work)
+
+---
+
+## Getting Started (Developers)
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+App runs at [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Meta
 
-## Learn More
+- **Location:** Full Remote
+- **Availability:** Freelance & full-time
+- **Stack:** React, Next.js, Nest.js, TypeScript, TailwindCSS, Supabase, AWS, Docker, Vitest
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Testimonials
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+> “Thomas demonstrated excellent expertise in both frontend and backend development. His code is clean, well-documented, and aligned with industry best practices. All projects were completed on time.”  
+> — Nicolas Ramel, Lead Developer, CAMPA
 
-## Deploy on Vercel
+> “It was a pleasure working with Thomas. He offered excellent solutions and exceeded the project's requirements.”  
+> — Timothy Swartz, Program Director, Integrative Phenomics
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+
+MIT
