@@ -1,26 +1,9 @@
 import { NextRequest } from "next/server";
-import { promises as fs } from "fs";
-import path from "path";
 import {
-  Visit,
   CreateVisitDTO,
   GeoLocationResponse,
 } from "@/src/domain/entities/visit";
-
-const VISITS_FILE = path.join(process.cwd(), "data", "visits.json");
-
-async function getVisits(): Promise<Visit[]> {
-  try {
-    const data = await fs.readFile(VISITS_FILE, "utf-8");
-    return JSON.parse(data);
-  } catch {
-    return [];
-  }
-}
-
-async function saveVisits(visits: Visit[]): Promise<void> {
-  await fs.writeFile(VISITS_FILE, JSON.stringify(visits, null, 2));
-}
+import { visitRedisRepository } from "@/src/infra/repositories/visit.redis.repository";
 
 function isLocalIp(ip: string): boolean {
   return (
@@ -81,7 +64,7 @@ function getClientIp(request: NextRequest): string {
 }
 
 export async function GET() {
-  const visits = await getVisits();
+  const visits = await visitRedisRepository.getAll();
   return Response.json(visits);
 }
 
@@ -100,16 +83,7 @@ export async function POST(request: NextRequest) {
     userAgent,
   };
 
-  const visit: Visit = {
-    id: crypto.randomUUID(),
-    ...visitData,
-    timestamp: new Date().toISOString(),
-    ip,
-  };
-
-  const visits = await getVisits();
-  visits.push(visit);
-  await saveVisits(visits);
-
-  return Response.json(visit, { status: 201 });
+  const visit = await visitRedisRepository.create(visitData);
+  
+  return Response.json({ ...visit, ip }, { status: 201 });
 }
